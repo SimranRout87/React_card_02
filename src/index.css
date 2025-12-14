@@ -1,0 +1,82 @@
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color:#333;
+  color: #fff;
+}
+.parent{
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.card{
+  display: flex;
+  flex-direction: column;
+    width: 220px;
+  background-color: #fff;
+  color: black;
+  border-radius: 20px;
+  padding: 10px;
+}
+.card img{
+  height:30px;
+  width:30px;
+}
+.top{
+  display: flex;
+  justify-content: space-between;
+}
+.top button{
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 7px;
+  border: 1px solid #c2c0c0;
+  border-radius: 5px;
+  background: transparent;
+  color: #aaaaaa;
+}
+.center h5,h3{
+  margin: 6px 0;
+}
+.center span{
+  color:#b1b1b1;
+  font-size: 8px;
+}
+.job-info {
+  display: flex;
+  gap: 3px;
+  margin: 8px 0;
+}
+.job-info h4 {
+  background-color: #c3c3c3;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 6px;
+  margin: 0;
+  color: #333;
+}  
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+  border-top: 1px solid #b1b1b1;
+  padding-top:20px;
+}
+.left h3,
+.left p{
+  margin: 0;
+}
+.left p{
+  font-size: 13px;
+  color: #777;
+}
+#btn{
+  padding:5px 10px;
+  border: none;
+  border-radius: 5px;
+  column-width: 600;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+}
